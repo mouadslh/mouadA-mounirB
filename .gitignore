@@ -16,6 +16,9 @@ models/*
 data/*
 !data/.gitkeep
 !data/sample_reviews.csv
+# TP7 : corpus et jeu d'évaluation versionnés (l'index data/chroma/ reste ignoré via data/*)
+!data/corpus/
+!data/eval/
 mlruns/
 mlflow.db
 

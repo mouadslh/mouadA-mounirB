@@ -1,0 +1,24 @@
+rappel@k                   1.0
+exactitude_citations       0.0
+fidelite_mots_cles         0.27
+abstention_hors_corpus     1.0
+appels_llm                 17
+citations_rejetees         0
+
+   {'q': 'Quelle commande permet de t�l�charger le mod�le de langage', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Pourquoi le tout premier appel au mod�le est-il lent ?', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': "Quels sont les avantages d'un mod�le � poids ouverts ex�cu", 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Que garantit le mode JSON et que ne garantit-il pas ?', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Que fait le code quand la sortie du mod�le ne respecte pas', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Pourquoi deux phrases sans mot commun peuvent-elles �tre p', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': "Quelle est la taille maximale d'un chunk dans le cours ?", 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Pourquoi ChromaDB a-t-il �t� retenu plut�t que FAISS ?', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Dans quel cas le pipeline r�pond-il sans appeler le mod�le', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Quelles donn�es ne doivent jamais quitter la machine ?', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': "Quelle est la capitale de l'Australie ?", 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': "Comment configurer un Ingress Kubernetes pour l'API ?", 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Quelle note ai-je obtenue au TP3 ?', 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': "Quel est le prix d'un billet d'avion Casablanca-Paris ?", 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Combien de param�tres compte le mod�le GPT-4 ?', 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Quelle variable r�gle le nombre maximal de mots dans un ch', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+   {'q': 'Combien co�te une maison � Rabat ?', 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}

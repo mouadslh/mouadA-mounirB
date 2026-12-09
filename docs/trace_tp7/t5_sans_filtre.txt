@@ -1,0 +1,4 @@
+0.81  TP7    TP7_prerequis.md � 3. T�l�charger le mod�le de langage
+0.81  TP7    TP7_prerequis.md � 3. T�l�charger le mod�le de langage
+0.75  TP7    TP7_prerequis.md � 5. T�l�charger le mod�le d'embedding
+0.73  TP7    TP7_prerequis.md � 2. Installer Ollama

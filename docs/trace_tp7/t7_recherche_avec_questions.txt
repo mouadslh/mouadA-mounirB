@@ -1,0 +1,21 @@
+rappel@k                   1.0
+score_top_min_in           0.59
+score_top_max_out          0.74
+
+   {'q': 'Quelle commande permet de t�l�charger le mod�le de langage', 'top': 0.77, 'retrouve': True, 'premier': '3. T�l�charger le mod�le de langag'}
+   {'q': 'Pourquoi le tout premier appel au mod�le est-il lent ?', 'top': 0.7, 'retrouve': True, 'premier': '3. T�l�charger le mod�le de langag'}
+   {'q': "Quels sont les avantages d'un mod�le � poids ouverts ex�cu", 'top': 0.72, 'retrouve': True, 'premier': '1.1 Objectifs'}
+   {'q': 'Que garantit le mode JSON et que ne garantit-il pas ?', 'top': 0.74, 'retrouve': True, 'premier': '2.7 Questions de v�rification'}
+   {'q': 'Que fait le code quand la sortie du mod�le ne respecte pas', 'top': 0.73, 'retrouve': True, 'premier': '2.3 Code comment� : sch�ma et vali'}
+   {'q': 'Pourquoi deux phrases sans mot commun peuvent-elles �tre p', 'top': 0.59, 'retrouve': True, 'premier': '3.4 D�couper un document Markdown'}
+   {'q': "Quelle est la taille maximale d'un chunk dans le cours ?", 'top': 0.75, 'retrouve': True, 'premier': '4.7 Tableau : les param�tres du pi'}
+   {'q': 'Pourquoi ChromaDB a-t-il �t� retenu plut�t que FAISS ?', 'top': 0.73, 'retrouve': True, 'premier': '3.6 Tableau comparatif : FAISS ou '}
+   {'q': 'Dans quel cas le pipeline r�pond-il sans appeler le mod�le', 'top': 0.76, 'retrouve': True, 'premier': '4.9 Questions de v�rification'}
+   {'q': 'Quelles donn�es ne doivent jamais quitter la machine ?', 'top': 0.73, 'retrouve': True, 'premier': '5.5 Confidentialit�'}
+   {'q': "Quelle est la capitale de l'Australie ?", 'top': 0.71, 'retrouve': None, 'premier': '4.5 Code comment� : g�n�ration ave'}
+   {'q': "Comment configurer un Ingress Kubernetes pour l'API ?", 'top': 0.67, 'retrouve': None, 'premier': '5.2 �valuer un RAG'}
+   {'q': 'Quelle note ai-je obtenue au TP3 ?', 'top': 0.69, 'retrouve': None, 'premier': '5.2 �valuer un RAG'}
+   {'q': "Quel est le prix d'un billet d'avion Casablanca-Paris ?", 'top': 0.62, 'retrouve': None, 'premier': '1.7 Questions de v�rification'}
+   {'q': 'Combien de param�tres compte le mod�le GPT-4 ?', 'top': 0.74, 'retrouve': None, 'premier': '4.7 Tableau : les param�tres du pi'}
+   {'q': 'Quelle variable r�gle le nombre maximal de mots dans un ch', 'top': 0.74, 'retrouve': True, 'premier': '4.7 Tableau : les param�tres du pi'}
+   {'q': 'Combien co�te une maison � Rabat ?', 'top': 0.61, 'retrouve': None, 'premier': '5.1 Objectifs'}

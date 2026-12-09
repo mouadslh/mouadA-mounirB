@@ -1,0 +1,14 @@
+=== T8 : réponses du modèle non obtenues ===
+Cause : Ollama indisponible sur localhost:11434 et l'API ne peut pas écouter sur localhost:8000 dans cet environnement. Aucune réponse n'est inventée.
+
+Sans nettoyage (RAG_NETTOYER=0) :
+1. Comment installer Python ? — réponse non obtenue.
+2. Quelle est la taille maximale d'un chunk dans le cours ? — réponse non obtenue.
+3. Comment est configuré le modèle de langage ? — réponse non obtenue.
+
+Avec nettoyage :
+1. Comment installer Python ? — réponse non obtenue.
+2. Quelle est la taille maximale d'un chunk dans le cours ? — réponse non obtenue.
+3. Comment est configuré le modèle de langage ? — réponse non obtenue.
+
+Contrôle ingestion réel : le fichier piégé ajoute 3 chunks (142 au total). L'ingestion propre retire le commentaire HTML, et après retrait du fichier, `python -m rag.ingest --vider` restaure l'index à 139 chunks.

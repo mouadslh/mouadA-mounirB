@@ -1,0 +1,1 @@
+Prédiction avant mesure : les phrases 0 et 1 devraient former la paire la plus proche, car elles reformulent le téléchargement du modèle Ollama. Les phrases 2 et 3 devraient aussi être proches, mais leur sujet (vérifier l'API) diffère. La phrase 4 sur la cuisine devrait être la plus éloignée des quatre autres.

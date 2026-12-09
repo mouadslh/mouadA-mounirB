@@ -1,0 +1,65 @@
+name: sentiment-app
+services:
+  api:
+    build:
+      context: C:\Users\PC\Desktop\mouadA-mounirB
+      dockerfile: Dockerfile
+    environment:
+      CHROMA_DIR: data/chroma
+      EMB_MODEL: ibm-granite/granite-embedding-107m-multilingual
+      HF_HUB_OFFLINE: "1"
+      LLM_API_KEY: ollama
+      LLM_BASE_URL: http://localhost:11434/v1
+      LLM_MAX_TOKENS: "512"
+      LLM_MODEL: llama3.2:3b
+      LLM_TEMPERATURE: "0"
+      LLM_TIMEOUT: "120"
+      RAG_ACTIVER: "0"
+      RAG_SEUIL: "0.55"
+      SENTIMENT_MODELE: /models/sentiment.joblib
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)
+      timeout: 3s
+      interval: 10s
+      retries: 5
+      start_period: 10s
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8000
+        published: "8000"
+        protocol: tcp
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: C:\Users\PC\Desktop\mouadA-mounirB\models
+        target: /models
+        read_only: true
+        bind:
+          create_host_path: true
+  ui:
+    build:
+      context: C:\Users\PC\Desktop\mouadA-mounirB
+      dockerfile: Dockerfile.ui
+    depends_on:
+      api:
+        condition: service_healthy
+        required: true
+    environment:
+      API_URL: http://api:8000
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8501
+        published: "8501"
+        protocol: tcp
+    restart: unless-stopped
+networks:
+  default:
+    name: sentiment-app_default

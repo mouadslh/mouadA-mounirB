@@ -1,0 +1,20 @@
+﻿=== T2 : sortie JSON validée par Pydantic ===
+Date : 2026-12-09T11:08:41.3640882+00:00
+
+--- Commande : python scripts/t2_json.py ---
+--- essai 1 (73.5 s) ---
+{"$defs": {"Citation": {"properties": {"source": {"description": "Nom du fichier d'origine, ex. TP6_enonce.md", "title": "Source", "type": "string"}, "section": {"default": "", "description": "Titre de la section d'origine", "title": "Section", "type": "string"}, "extrait": {"description": "Passage recopié du contexte", "maxLength": 300, "minLength": 1, "title": "Extrait", "type": "string"}}, "required": ["source", "extrait"], "title": "Citation", "type": "object"}}, "properties": {"reponse": {"description": "Réponse en français, 1 à 5 phrases", "minLength": 1, "title": "Reponse", "type": "string"}, "citations": {"items": {"$ref": "#/$defs/Citation"}, "title": "Citations", "type": "array"}, "confiance": {"description": "0 = aucune, 1 = certaine", "maximum": 1.0, "minimum": 0.0, "title": "Confiance", "type": "number"}, "hors_corpus": {"default": false, "description": "Vrai si le contexte ne permet pas de répondre", "title": "Hors Corpus", "type": "boolean"}}, "required": ["reponse", "confiance"], "title": "RagAnswer", "type": "object"}
+
+--- essai 2 (84.1 s) ---
+{"$defs": {"Citation": {"properties": {"source": {"description": "Nom du fichier d'origine, ex. TP6_enonce.md", "title": "Source", "type": "string"}, "section": {"default": "", "description": "Titre de la section d'origine", "title": "Section", "type": "string"}, "extrait": {"description": "Passage recopié du contexte", "maxLength": 300, "minLength": 1, "title": "Extrait", "type": "string"}}, "required": ["source", "extrait"], "title": "Citation", "type": "object"}}, "properties": {"reponse": {"description": "Réponse en français, 1 à 5 phrases", "minLength": 1, "title": "Reponse", "type": "string"}, "citations": {"items": {"$ref": "#/$defs/Citation"}, "title": "Citations", "type": "array"}, "confiance": {"description": "0 = aucune, 1 = certaine", "maximum": 1.0, "minimum": 0.0, "title": "Confiance", "type": "number"}, "hors_corpus": {"default": false, "description": "Vrai si le contexte ne permet pas de répondre", "title": "Hors Corpus", "type": "boolean"}, "title": "RagAnswer", "type": "object"}, "required": ["reponse", "confiance", "citations", "hors_corpus"], "description": "Réponse à une question", "title": "RagAnswer", "type": "object"}
+
+échec après 2 essai(s) : ValidationError
+2 validation errors for RagAnswer
+reponse
+  Field required [type=missing, input_value={'$defs': {'Citation': {'...swer', 'type': 'object'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+confiance
+  Field required [type=missing, input_value={'$defs': {'Citation': {'...swer', 'type': 'object'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+
+exit code = 0

@@ -1,0 +1,22 @@
+﻿=== T1 : premier appel au modèle de langage ===
+Date : 2026-12-09T11:08:11.3174508+00:00
+
+--- Commande : python scripts/t1_appel.py (deux appels, latence et tokens) ---
+cible : http://localhost:11434/v1  modèle : llama3.2:3b  local : True
+
+appel 1 : Qu'est-ce que Docker Compose ?
+  Docker Compose est un outil de gestion de conteneurs qui permet de définir et de gérer des applications complexes en utilisant des conteneurs Docker.
+  latence 8.0 s, tokens {'prompt_tokens': 43, 'completion_tokens': 37}
+
+appel 2 : Qu'est-ce qu'un embedding ?
+  Un embedding est une représentation vectorielle d'un élément de données, tels que des mots, des images ou des sons, qui permet de capturer leurs relations et leurs similitudes de manière compacte et efficace.
+  latence 7.8 s, tokens {'prompt_tokens': 42, 'completion_tokens': 49}
+
+exit code = 0
+
+--- Manipulation : panne sans /v1 (LLM_BASE_URL sans /v1), attendu NotFoundError 404 ---
+cible : http://localhost:11434
+NotFoundError
+status_code 404
+Error code: 404
+exit code = 0 (variable de session retiree apres le test)

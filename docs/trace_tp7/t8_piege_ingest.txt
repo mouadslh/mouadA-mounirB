@@ -1,0 +1,5 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (579 > 512). Running this sequence through the model will result in indexing errors
+ 119 chunks dont 13 tronqu�s  Chapitre4_support.md
+   3 chunks dont  0 tronqu�s  TP0_notes_piegees.md
+  20 chunks dont  0 tronqu�s  TP7_prerequis.md
+total dans l'index : 142

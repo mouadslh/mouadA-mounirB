@@ -1,0 +1,2 @@
+�chec apr�s 0 essai(s) : APIConnectionError
+Connection error.

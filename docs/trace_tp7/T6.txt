@@ -1,0 +1,7 @@
+=== T6 : API locale ===
+Lancement tenté en arrière-plan : `uvicorn api.main:app --port 8000`.
+La sonde de santé n'a pas pu se connecter. Message Windows exact :
+
+Une tentative d’accès à un socket de manière interdite par ses autorisations d’accès a été tentée. (127.0.0.1:8000)
+
+Conséquence : aucune requête HTTP /health, /predict, /v1/rag/stats ou /v1/rag/ask n'a obtenu de réponse. Les trois questions RAG et la requête `{"question":"ok"}` n'ont donc pas de réponse/code HTTP mesuré.

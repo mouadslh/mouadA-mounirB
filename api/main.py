@@ -4,12 +4,14 @@ Lancer : uvicorn api.main:app --reload
 Doc    : http://localhost:8000/docs
 """
 import logging
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from api.model import load_model
+from api.rag_router import router as rag_router
 from api.schemas import HealthResponse, PredictRequest, PredictResponse
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -22,6 +24,12 @@ async def lifespan(app: FastAPI):
     logger.info("Démarrage de l'API...")
     app.state.classifier = load_model()
     logger.info("Modèle chargé avec succès : %s", app.state.classifier.model_name)
+    # Chargement local facultatif : l'image Docker légère n'embarque pas les dépendances RAG.
+    if os.getenv("RAG_ACTIVER", "1") == "1":
+        from rag.generate import RagPipeline  # pragma: no cover
+        app.state.rag = RagPipeline()
+    else:
+        app.state.rag = None
     yield
     logger.info("Arrêt de l'API")
 
@@ -32,6 +40,9 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan,
 )
+
+# Routes /v1/rag : le pipeline RAG est branché sur l'application du TP3.
+app.include_router(rag_router)
 
 # CORS : indispensable pour un frontend web (TP5). En production, lister les domaines autorisés.
 app.add_middleware(

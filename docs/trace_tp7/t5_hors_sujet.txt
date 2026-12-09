@@ -1,0 +1,4 @@
+0.71  AUTRE  Chapitre4_support.md � 4.5 Code comment� : g�n�ration avec citations et abstention
+0.67  AUTRE  Chapitre4_support.md � 4.6 Code comment� : exposition dans l'API
+0.67  AUTRE  Chapitre4_support.md � 5.2 �valuer un RAG
+0.57  AUTRE  Chapitre4_support.md � 0.2 Ce que nous allons construire
