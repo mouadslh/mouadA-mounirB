@@ -1,3 +1,4 @@
+AVERTISSEMENT : sortie issue d'APIConnectionError, sans valeur de mesure pour le modèle.
 rappel@k                   1.0
 exactitude_citations       0.0
 fidelite_mots_cles         0.27
@@ -22,3 +23,4 @@ citations_rejetees         0
    {'q': 'Combien de param�tres compte le mod�le GPT-4 ?', 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
    {'q': 'Quelle variable r�gle le nombre maximal de mots dans un ch', 'attendu_hors': False, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
    {'q': 'Combien co�te une maison � Rabat ?', 'attendu_hors': True, 'obtenu_hors': True, 'citations': 0, 'rejetees': 0, 'llm': True}
+

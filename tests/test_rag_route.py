@@ -28,6 +28,18 @@ def test_ask_sans_pipeline_repond_503() -> None:
     assert r.json()["detail"] == "RAG non initialisé"
 
 
+def test_ingest_sans_pipeline_repond_503() -> None:
+    r = _client().post("/v1/rag/ingest")
+    assert r.status_code == 503
+    assert r.json()["detail"] == "RAG non initialisé"
+
+
+def test_stats_sans_pipeline_repond_503() -> None:
+    r = _client().get("/v1/rag/stats")
+    assert r.status_code == 503
+    assert r.json()["detail"] == "RAG non initialisé"
+
+
 def test_ingest_relance_l_ingestion(monkeypatch) -> None:
     """POST /v1/rag/ingest délègue à rag.ingest.ingerer et renvoie le bilan et le total."""
 

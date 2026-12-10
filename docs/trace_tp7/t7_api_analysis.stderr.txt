@@ -1,0 +1,10 @@
+INFO:     Started server process [12948]
+INFO:     Waiting for application startup.
+2026-12-10 20:26:42,795 INFO Démarrage de l'API...
+2026-12-10 20:26:45,099 INFO Modèle chargé avec succès : tfidf-logreg (TP2, models/sentiment.joblib)
+2026-12-10 20:27:11,771 INFO Use pytorch device_name: cpu
+2026-12-10 20:27:11,773 INFO Load pretrained SentenceTransformer: ibm-granite/granite-embedding-107m-multilingual
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|##########| 1/1 [00:00<00:00, 30.31it/s]
+2026-12-10 20:27:50,685 INFO HTTP Request: POST http://localhost:11434/v1/chat/completions "HTTP/1.1 200 OK"

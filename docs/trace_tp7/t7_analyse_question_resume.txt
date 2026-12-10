@@ -1,0 +1,1 @@
+status=ok elapsed=22.6 latency=22.31 hors=True citations=0 rejected=1 answer=Je ne peux pas étayer de réponse à partir du cours : Le tout premier appel au modèle est lent car le modèle se charge en mémoire, ce qui prend du temps.

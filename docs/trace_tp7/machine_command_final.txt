@@ -1,0 +1,1 @@
+PowerShell: Get-CimInstance Win32_Processor | Select-Object -First 1 -ExpandProperty Name; Get-CimInstance Win32_ComputerSystem | Select-Object -ExpandProperty TotalPhysicalMemory; $PSVersionTable.PSVersion

@@ -1,0 +1,238 @@
+........................................................................ [  6%]
+...xx..x.xx.x..........x..xx...............x...x...x.x...x...x.........x [ 12%]
+.....x.....x.....x.x.x.....x.x...xx.x..x.xx.x....xx.xx.x...........x.x.. [ 19%]
+.x...x.............x....x..........x...x.x...............x..x....x...... [ 25%]
+.x.x..xx...x...x.x..x...............xx....x..x.x...x...............xxx.x [ 32%]
+.x...........xxx....xx....x...x.x....x.....x...x...........x...x.x..xx.. [ 38%]
+.......x.....x...........x........x........x........x...xx....x..x...x.x [ 45%]
+...x..................x...x....x.........xx........xxx.............x.x.x [ 51%]
+.x.......x.x.x....xx.x....x....x............x........x.....x...x.x.x.x.. [ 58%]
+.x.x..............xx...x...x....x........x...x....x..x.x...........x.x.. [ 64%]
+...................x..............x..xxx.x.....x.....x..x.....x.x..x.... [ 70%]
+.x..x....................x....xx.........x.x...xx..xx....x.............. [ 77%]
+.x.x.x...........x...........x.....x...x.....x.x...........x.x.......xxx [ 83%]
+.....x.x.......x...........x.......x...x.x.....x.x.x.xx.xx..xx...x.x..x. [ 90%]
+.xxx.x.x.x.....x.x...x.x.x...x..x...x....x.x.....x..xx.x.....x.......... [ 96%]
+.....................................                                    [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:37
+  C:\Users\PC\Desktop\mouadA-mounirB\.venv\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-6] - Le score de cette phrase courte est invers� par le mod�le entra�n� sur des avis de d�monstration plus vari�s.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-7] - Le mod�le ne rep�re pas correctement la port�e de la n�gation dans cette phrase.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-10] - Le mod�le ne comprend pas le retournement ironique entre � g�nial � et la panne.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-12] - Le vocabulaire positif appris sur � mieux � masque les termes n�gatifs de la fin.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-13] - La n�gation de probl�me n�est pas correctement capt�e par le mod�le de d�monstration.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-15] - Le jugement mitig� et la n�gation induisent un faux positif sur le mod�le de d�monstration.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-26] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-29] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-30] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-46] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-50] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-54] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-56] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-60] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-64] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-74] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-80] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-86] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-92] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-94] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-96] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-102] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-104] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-108] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-109] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-111] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-114] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-116] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-117] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-119] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-124] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-125] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-127] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-128] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-130] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-142] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-144] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-148] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-152] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-166] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-171] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-182] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-186] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-188] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-204] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-207] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-212] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-220] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-222] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-225] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-226] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-230] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-234] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-236] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-239] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-255] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-256] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-261] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-264] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-266] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-270] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-286] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-287] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-288] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-290] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-292] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-304] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-305] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-306] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-311] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-312] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-317] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-321] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-323] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-328] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-334] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-338] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-350] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-354] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-356] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-359] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-360] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-370] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-376] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-388] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-397] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-406] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-415] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-419] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-420] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-425] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-428] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-432] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-434] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-438] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-457] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-461] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-466] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-476] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-477] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-486] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-487] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-488] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-502] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-504] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-506] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-508] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-516] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-518] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-520] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-525] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-526] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-528] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-533] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-538] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-551] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-560] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-566] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-570] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-572] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-574] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-576] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-580] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-582] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-597] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-598] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-602] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-606] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-611] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-620] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-624] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-629] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-632] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-634] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-646] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-648] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-670] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-685] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-688] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-689] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-690] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-692] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-698] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-704] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-707] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-713] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-715] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-718] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-724] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-727] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-748] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-753] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-754] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-764] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-766] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-770] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-771] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-774] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-775] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-780] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-796] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-798] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-800] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-812] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-824] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-830] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-834] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-840] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-842] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-854] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-856] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-864] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-865] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-866] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-872] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-874] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-882] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-894] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-902] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-906] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-908] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-914] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-916] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-918] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-920] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-921] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-923] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-924] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-927] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-928] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-932] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-934] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-937] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-940] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-941] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-942] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-944] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-946] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-948] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-954] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-956] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-960] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-962] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-964] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-968] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-971] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-975] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-980] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-982] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-988] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-991] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-992] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-994] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+XFAIL tests/test_jeu_or.py::test_pas_d_erreur_franche[ligne-1000] - Erreur franche observ�e par la CI TP6 : le mod�le de d�monstration pr�dit la classe oppos�e.
+903 passed, 214 xfailed, 1 warning in 76.19s (0:01:16)

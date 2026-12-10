@@ -35,15 +35,19 @@ def ask(req: AskRequest, request: Request) -> AskResponse:
 
 @router.post("/ingest")
 def ingest(request: Request) -> dict:
+    rag = getattr(request.app.state, "rag", None)
+    if rag is None:
+        raise HTTPException(status_code=503, detail="RAG non initialisé")
     from rag.ingest import ingerer
-    rag = request.app.state.rag
     bilan = ingerer(col=rag.retriever.col, emb=rag.retriever.emb)
     return {"fichiers": bilan, "total": rag.retriever.col.count()}
 
 
 @router.get("/stats")
 def stats(request: Request) -> dict:
-    rag = request.app.state.rag
+    rag = getattr(request.app.state, "rag", None)
+    if rag is None:
+        raise HTTPException(status_code=503, detail="RAG non initialisé")
     col = rag.retriever.col
     return {"collection": col.name, "chunks": col.count(), "modele_llm": rag.llm.config.model,
             "local": rag.llm.config.is_local}

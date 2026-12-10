@@ -1,0 +1,8 @@
+=== git check-ignore -v data/corpus/TP7_prerequis.md data/eval/questions.jsonl (aucune sortie attendue) ===
+(aucune sortie : corpus et évaluation non ignorés)
+=== git check-ignore -v data/chroma ===
+.gitignore:16:data/*	data/chroma
+=== fichiers suivis ===
+data/corpus/Chapitre4_support.md
+data/corpus/TP7_prerequis.md
+data/eval/questions.jsonl
