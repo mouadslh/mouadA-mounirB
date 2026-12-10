@@ -55,7 +55,12 @@ def test_ingest_relance_l_ingestion(monkeypatch) -> None:
 
 def test_ask_avec_pipeline_renvoie_reponse_et_sources() -> None:
     rag = SimpleNamespace(ask=lambda question, k, tp: {
-        "answer": {"reponse": "Réponse fondée", "citations": [], "confiance": 0.8, "hors_corpus": False},
+        "answer": {
+            "reponse": "Réponse fondée",
+            "citations": [{"source": "TP1.md", "section": "Cours", "extrait": "un extrait"}],
+            "confiance": 0.8,
+            "hors_corpus": False,
+        },
         "hits": [{"source": "TP1.md", "section": "Cours", "score": 0.8123}],
         "llm_appele": True,
         "citations_rejetees": 0,

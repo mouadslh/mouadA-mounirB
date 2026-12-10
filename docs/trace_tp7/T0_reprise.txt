@@ -1,0 +1,10 @@
+== Pr�requis du TP7 ==
+  [OK       ] P1  Python 3.11.5 (3.11 ou plus requis)
+  [OK       ] P2  openai 3.66.0 | python-dotenv 1.0.1 | pydantic 2.14.4 | sentence-transformers 3.2.1 | chromadb 1.5.9 | torch 2.15.0
+  [OK       ] P3  serveur joignable sur http://localhost:11434/v1 (9 mod�le(s))
+  [OK       ] P4  mod�le qwen2.5:3b pr�sent
+  [OK       ] P5  g�n�ration JSON valide en 24.7 s (le premier appel charge le mod�le)
+  [OK       ] P6  embeddings granite-embedding-107m-multilingual : dimension 384, 4.2 s, proche 0.69 > loin 0.49
+  [OK       ] P7  140 Go libres sur le disque du d�p�t
+
+R�sultat : 7/7 v�rifications r�ussies, 0 attention, 0 �chec(s)

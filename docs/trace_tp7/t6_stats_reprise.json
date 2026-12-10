@@ -1,0 +1,6 @@
+{
+  "collection": "cours",
+  "chunks": 139,
+  "modele_llm": "llama3.2:1b",
+  "local": true
+}

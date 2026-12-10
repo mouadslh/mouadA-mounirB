@@ -1,0 +1,4 @@
+Évaluation T7 complète — reprise du 10/12/2026
+Commande : python -u -m rag.eval avec Ollama qwen2.5:3b actif.
+Résultat : interrompue manuellement après plus de 10 minutes sans sortie. Le processus Python restait actif et llama-server utilisait 100 % CPU. Une première exécution antérieure concurrente a été arrêtée afin de ne garder qu'une seule évaluation, puis l'unique reprise a également été arrêtée sans produire de métriques.
+Conclusion : aucune métrique T7 pipeline complet n'est enregistrée pour cette reprise. Les mesures de recherche seule restent valides; l'ancien essai avec APIConnectionError n'est pas une évaluation du modèle.
