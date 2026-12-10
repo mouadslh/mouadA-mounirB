@@ -1,4 +1,8 @@
-"""Paquet rag : charge .env avant tout module, pour que CHROMA_DIR, EMB_MODEL et RAG_SEUIL soient lus."""
-from dotenv import load_dotenv
-
-load_dotenv()
+"""Paquet rag : charge .env quand python-dotenv est installé (mode RAG local)."""
+try:
+    from dotenv import load_dotenv
+except ModuleNotFoundError:
+    # L'image API légère expose aussi les routes RAG, mais peut démarrer avec le RAG désactivé.
+    pass
+else:
+    load_dotenv()

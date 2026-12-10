@@ -9,6 +9,7 @@ ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 SENTIMENT_MODELE=/models/sentim
 WORKDIR /app
 COPY --from=builder /install /usr/local
 COPY api/ ./api/
+COPY rag/ ./rag/
 COPY sentiment_app/ ./sentiment_app/
 RUN useradd --uid 10001 --create-home appuser && mkdir -p /models && chown 10001:10001 /models
 USER 10001:10001

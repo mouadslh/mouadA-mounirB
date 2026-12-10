@@ -1,0 +1,8 @@
+status=running health=healthy user=10001:10001
+INFO:     Started server process [1]
+INFO:     127.0.0.1:33728 - "GET /health HTTP/1.1" 200 OK
+INFO:     Waiting for application startup.
+2026-12-10 00:22:30,274 INFO Démarrage de l'API...
+2026-12-10 00:22:32,191 INFO Modèle chargé avec succès : tfidf-logreg (TP2, models/sentiment.joblib)
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
