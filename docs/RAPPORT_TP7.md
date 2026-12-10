@@ -20,7 +20,7 @@ Machine : processeur À COMPLÉTER · RAM À COMPLÉTER Go · PowerShell À COMP
 | T5 | Recherche « commande télécharge le modèle » | meilleur score 0,81 ; quatre passages du cours TP7. |
 | T5 | Même question filtrée TP7 | meilleur score 0,81 ; mêmes passages. |
 | T5 | Question Australie hors corpus | premier score 0,71 ; la recherche retourne quand même un passage. |
-| T6 | `/health`, `/predict`, stats | Réussis avec l’API locale : santé OK, prédiction POSITIVE (0,78), RAG actif avec 139 chunks. Traces `t6_health_reprise.json`, `t6_predict_reprise.json`, `t6_stats_qwen_reprise.json`. |
+| T6 | `/health`, `/predict`, stats et validation | Réussis avec l’API locale : santé OK, prédiction POSITIVE (0,78), RAG actif avec 139 chunks. `tests/test_rag.py` confirme aussi HTTP 422 pour `{"question":"ok"}` et pour un `tp` invalide. Traces `t6_health_reprise.json`, `t6_predict_reprise.json`, `t6_stats_qwen_reprise.json`. |
 | T6 | Réponses RAG | Q1 a renvoyé `ollama pull llama3.2:1b`, incorrect pour la question posée (178,7 s). Q2 donne correctement 150 mots, citation du cours (103,14 s). Q3 hors corpus : délai HTTP de 300 s, sans réponse exploitable. |
 | T7 | Recherche seule (15 questions du jeu initial) | rappel@k 1,0 ; score_top_min_in 0,59 ; score_top_max_out 0,74. |
 | T7 | Seuil | `RAG_SEUIL=0.55`, strictement sous 0,59. Ce seuil garde les questions légitimes mesurées mais ne sépare pas le hors sujet (0,74 > 0,59). |
