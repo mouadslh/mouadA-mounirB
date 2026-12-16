@@ -2,11 +2,10 @@
 from __future__ import annotations
 
 import os
-from typing import Any, cast
+from typing import TYPE_CHECKING, Any, cast
 
-import chromadb
-from chromadb.config import Settings
-from sentence_transformers import SentenceTransformer
+if TYPE_CHECKING:
+    import chromadb
 
 EMB_MODEL = os.getenv("EMB_MODEL", "ibm-granite/granite-embedding-107m-multilingual")
 CHROMA_DIR = os.getenv("CHROMA_DIR", "data/chroma")
@@ -17,6 +16,8 @@ class Embedder:
     """Un seul modèle chargé pour toute l'application (chargement mesuré : 2 à 4 s)."""
 
     def __init__(self, name: str = EMB_MODEL) -> None:
+        from sentence_transformers import SentenceTransformer
+
         # .float() : le modèle est publié en bfloat16, très lent sur beaucoup de processeurs
         self.model = SentenceTransformer(name).float()
 
@@ -30,6 +31,9 @@ class Embedder:
 
 
 def get_collection(path: str = CHROMA_DIR, name: str = COLLECTION) -> chromadb.Collection:
+    import chromadb
+    from chromadb.config import Settings
+
     client = chromadb.PersistentClient(
         path=path,
         settings=Settings(anonymized_telemetry=False),   # rien ne sort (section 5.5)
