@@ -69,4 +69,6 @@ Les six réponses brutes T8 et les sorties de test sont dans [`trace_tp7/`](trac
 
 ## Répartition du travail
 
-À COMPLÉTER
+- **Elhamss Med Mounir** : préparation et contrôle des prérequis (T0), appels au modèle et validation JSON (T1–T2), comparaison des embeddings et ingestion du corpus (T3–T4).
+- **Mouad Salah** : recherche dans le corpus (T5), intégration et essais de l’API RAG (T6), évaluation et analyse des résultats (T7), vérification de la sécurité et des tests (T8).
+- **Ensemble** : validation finale, interprétation des mesures et rédaction du rapport.
