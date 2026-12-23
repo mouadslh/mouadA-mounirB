@@ -1,0 +1,7 @@
+local_outputs/
+data/
+__pycache__/
+.venv/
+.venv312/
+.python/
+.tools/

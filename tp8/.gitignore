@@ -1,0 +1,9 @@
+local_outputs/
+pipeline.yaml
+journal.txt
+__pycache__/
+.venv/
+.venv312/
+.python/
+pipeline_cluster.yaml
+.tools/
