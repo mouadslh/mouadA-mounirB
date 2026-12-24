@@ -3,13 +3,13 @@
 Usage : python lancer.py [seuil] [--cache]
 L'écran montre l'essentiel ; le journal complet est dans journal.txt.
 """
-import re
 import os
-from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
 import time
+from pathlib import Path
 
 UTILE = re.compile(r"avis, test|F1|promu|finished with|Skipping|Durée|Error|Traceback")
 
@@ -37,7 +37,6 @@ sys.stdout = Filtre(sys.stdout, journal)
 sys.stderr = Filtre(sys.stderr, journal)
 
 from kfp import local  # noqa: E402  (après la mise en place du filtre)
-
 from pipeline import pipeline_sentiment  # noqa: E402
 
 # Le lanceur KFP utilise normalement sh pour installer KFP et exécuter le
